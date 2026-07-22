@@ -17,15 +17,6 @@ Designed for modern Linux setups looking for a state-of-the-art, future-proof de
 
 ---
 
-## Screenshot Reference 📸
-
-*Once you take screenshots of your custom setup, embed them here to wow the open-source community!*
-```markdown
-![Aether Modern Dark Desktop Setup](screenshots/desktop.png)
-```
-
----
-
 ## Prerequisites 🛠️
 
 To unlock the full potential of Aether's floating panel and application window blur, ensure you have the following **GNOME Shell Extensions** enabled:
